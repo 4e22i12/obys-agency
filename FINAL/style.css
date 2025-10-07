@@ -18,7 +18,7 @@ html, body {
     /* background-color: white; */
     border: 1px solid #ffffffbe;
     position: fixed;
-    z-index: 99;
+    z-index: 999;
     mix-blend-mode: difference;
     transform: translate(-50%,-50%);
 }
@@ -150,8 +150,15 @@ html, body {
     margin-top: 15vh;
 }
 
-.hero h1, h2{
+.hero h1{
     font-size: 7.3vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 7.2vw;
+}
+
+.hero h2{
+    font-size: 7.2vw;
     font-weight: 600;
     text-transform: uppercase;
     line-height: 7.2vw;
@@ -159,6 +166,6 @@ html, body {
 
 .hero h2:hover{
     -webkit-text-stroke: 2px #fff;
-    font-weight: 500;
     color: transparent;
+    font-weight: 500;
 }
